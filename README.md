@@ -197,6 +197,7 @@ Neo4j graph database.
 - [store-utils](https://github.com/jexp/store-utils) - Utilities to compact, copy, fix, analyse Neo4j stores.
 - [ineo](https://github.com/cohesivestack/ineo)- A simple but useful Neo4j instance manager.
 - [yFiles neo4j Graph Explorer](https://www.yworks.com/blog/neo4j-node-design) - A simple, free online tool to visualize your graph data and database schema.
+- [ODEI](https://api.odei.ai) - Constitutional world model for AI agents built on Neo4j — 91-node knowledge graph across 6 semantic domains, 7-layer safety guardrails, MCP server integration. [GitHub](https://github.com/odei-ai/web)
 
 ## Learn
 
