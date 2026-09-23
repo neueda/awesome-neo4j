@@ -212,6 +212,7 @@ Neo4j graph database.
 
 - [Neo4j's Idea board](https://trello.com/b/2zFtvDnV/public-idea-board)
 - [Hardware Sizing Calculator](https://neo4j.com/hardware-sizing-calculator/)
+- [neo4j-world](https://github.com/jajmangold/neo4j-world) - Persistent graph database for narrative world simulation with drama-state relationships (trust, resentment, attraction, tension), event taxonomy, and LLM prompt memory compression.
 
 # License
 
