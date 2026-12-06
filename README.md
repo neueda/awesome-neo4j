@@ -212,6 +212,7 @@ Neo4j graph database.
 
 - [Neo4j's Idea board](https://trello.com/b/2zFtvDnV/public-idea-board)
 - [Hardware Sizing Calculator](https://neo4j.com/hardware-sizing-calculator/)
+- [islam.museum Graph](https://islam.museum/en/graph/) - Free CC0 knowledge graph of Islamic history (95,118 nodes, 131,759 relationships) kept in git and projected into AuraDB Free, with REST API, MCP endpoint and load-into-your-own-Neo4j scripts.
 
 # License
 
